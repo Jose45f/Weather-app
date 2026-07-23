@@ -36,6 +36,19 @@
  </div>
 </div> 
 
+<script> 
+    const apiKey ="c4193cc3ec5aa43d39d910afab42f295";
+    const apiUrl="https://api.openweathermap.org/data/2.5/weather?units=metric&q=Queens";
+    async function checkWeather (){
+        const response = await fetch(apiUrl + `&appid=${apiKey}`);
+        var data = await response.json();
+        console.log(data);
+    }
+
+    checkWeather();
+</script>
 
 </body>
 </html>
+
+<!-- leaving off at  23 minutes -->
